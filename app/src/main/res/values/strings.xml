@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2-actividades</string>
+
+    <!-- Actividad 1 -->
+    <string name="activity_one_label">Actividad 1</string>
+    <string name="activity_one_title">¡Bienvenido!</string>
+    <string name="activity_one_message">Ingresa tu nombre para continuar</string>
+    <string name="hint_nombre">Tu nombre</string>
+    <string name="go_to_activity_two">Ir a Actividad 2</string>
+
+    <!-- Actividad 2 -->
+    <string name="activity_two_label">Actividad 2</string>
+    <string name="activity_two_message">Estás en la Actividad 2</string>
+    <string name="activity_two_greeting">Hola, %1$s</string>
+    <string name="back_to_activity_one">Regresar a Actividad 1</string>
+</resources>
